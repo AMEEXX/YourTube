@@ -1,0 +1,3 @@
+the video card in the videoplayer page and videp cards in the subcription page and also the video card in the channels page are not working..they are not routed to their desired pages.
+
+simple glow
